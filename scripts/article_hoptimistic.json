@@ -2,111 +2,293 @@
  "slug": "season-to-be-hoptimistic",
  "date": "2026-12-23",
  "topic": "Article",
- "title": {"en": "It’s the season to be hoptimistic.", "it": "hoptimistic", "pl": "Sezon na hoptymizm.", "it_pl": "hoptymizm"},
+ "title": {
+  "en": "It’s the season to be hoptimistic.",
+  "it": "hoptimistic",
+  "pl": "Sezon na hoptymizm.",
+  "it_pl": "hoptymizm"
+ },
  "dek": {
   "en": "Poland’s best rebrand has been going on for years, on streets you probably walk down. We think brand people should copy it.",
   "pl": "Najlepszy rebranding w Polsce trwa od lat, na ulicach, którymi pewnie chodzisz na co dzień. Uważamy, że ludzie od marek powinni go skopiować."
  },
- "by": {"en": "Phil Jacobson and David Anson", "pl": "Phil Jacobson i David Anson"},
- "hero": {"name": "torun-gingerbread", "w": 2132, "h": 960,
+ "by": {
+  "en": "Phil Jacobson and David Anson",
+  "pl": "Phil Jacobson i David Anson"
+ },
+ "hero": {
+  "name": "torun-gingerbread",
+  "w": 2132,
+  "h": 960,
   "alt": "Iga Sarzyńska Wzrusza Toruń: a shop front in Toruń, a box of iced gingerbread and the shop inside",
-  "alt_pl": "Iga Sarzyńska Wzrusza Toruń: witryna sklepu w Toruniu, pudełko lukrowanych pierników i wnętrze sklepu"},
+  "alt_pl": "Iga Sarzyńska Wzrusza Toruń: witryna sklepu w Toruniu, pudełko lukrowanych pierników i wnętrze sklepu"
+ },
  "og_alt": "Iced gingerbread from Iga Sarzyńska Wzrusza Toruń",
  "blocks": [
-  ["fig", {"name": "foksal-2012-now", "w": 816, "h": 1024,
+  [
+   "fig",
+   {
+    "name": "foksal-2012-now",
+    "w": 816,
+    "h": 1024,
     "alt": "Foksal Street in Warsaw: the tenement boarded up and covered in graffiti in 2012, and the same building restored now",
-    "alt_pl": "Ulica Foksal w Warszawie: kamienica zabita deskami i pokryta graffiti w 2012 roku i ten sam budynek dziś, po renowacji"}],
-  ["p", "In 2012, when one of us was in Poland for the Euros, Foksal 13 in central Warsaw was a mess. The windows were boarded up and there was graffiti all over the ground floor. A few years later, with the builders still in, someone paid more than 17 million złoty for two apartments in the restored pair at 13 and 15. That works out at over 36,000 złoty a square metre.",
-        "W 2012 roku, kiedy jeden z nas przyjechał do Polski na Euro, kamienica przy Foksal 13 w centrum Warszawy była w opłakanym stanie. Okna były zabite deskami, a cały parter pokrywało graffiti. Kilka lat później, kiedy budowlańcy wciąż jeszcze pracowali, ktoś zapłacił ponad 17 milionów złotych za dwa mieszkania w odnowionej parze kamienic pod numerami 13 i 15. To ponad 36 000 złotych za metr kwadratowy."],
-  ["p", "We keep coming back to that. It’s the same address, and the sort of people who would have walked straight past were suddenly spending millions to live there.",
-        "Wciąż do tego wracamy. Ten sam adres, a ludzie, którzy kiedyś przeszliby obok bez zatrzymania, nagle wydawali miliony, żeby tam zamieszkać."],
-  ["p", "If you run a brand, it’s probably close to what you’ve been asked for in 2027: new customers, at a better price, for something you already own.",
-        "Jeśli zarządzasz marką, to pewnie coś bardzo podobnego do tego, czego oczekuje się od ciebie w 2027 roku: nowych klientów, po lepszej cenie, za coś, co już masz."],
-
-  ["h", "It had already been redesigned", "Już raz ją unowocześniono"],
-  ["p", "The funny thing is that Foksal 13 had been modernised once before. In the 1930s Jan Wedel, of the chocolate, had all the ornament stripped off to bring it up to date. It probably looked terrific. By 2012 it was boarded up all the same.",
-        "Zabawne jest to, że Foksal 13 była już raz modernizowana. W latach 30. Jan Wedel, ten od czekolady, kazał skuć z niej wszystkie zdobienia, żeby wyglądała nowocześnie. Pewnie wyglądała świetnie. A w 2012 roku i tak stała zabita deskami."],
-  ["p", "The new front is gorgeous, and a sculptor modelled the figures for it in clay. But nobody spends that kind of money on a front. They were also buying the painted staircases, which were restored too, and the chance to live where Warsaw’s aristocracy used to.",
-        "Nowa fasada jest przepiękna, a figury do niej rzeźbiarz wymodelował w glinie. Ale nikt nie wydaje takich pieniędzy na samą fasadę. Kupujący płacili też za malowane klatki schodowe, które również odnowiono, i za możliwość zamieszkania tam, gdzie kiedyś mieszkała warszawska arystokracja."],
-  ["p", "Our industry has plenty of decorators, who make a brand look nicer to the customers it already has. We think Poland needs more brand architects, who bring in customers it’s never had and give them a reason to pay more.",
-        "W naszej branży nie brakuje dekoratorów, dzięki którym marka ładniej wygląda w oczach klientów, których już ma. Uważamy, że Polska potrzebuje więcej architektów marki, którzy przyprowadzają klientów, jakich firma nigdy nie miała, i dają im powód, żeby zapłacili więcej."],
-  ["p", "Suggest that to a Polish board and you’ll often hear <em lang=\"pl\">nie teraz</em>. Not now, let’s do the logo first. So the logo gets done, and whatever was actually interesting about the company stays in the basement.",
-        "Zaproponuj to polskiemu zarządowi, a często usłyszysz: <em>nie teraz</em>, najpierw zróbmy logo. Więc powstaje logo, a wszystko, co w firmie było naprawdę ciekawe, zostaje w piwnicy."],
-
-  ["h", "The gingerbread architect", "Architektka piernika"],
-  ["p", "Yes, gingerbread, in Christmas week. Sorry. But one of us went to Toruń, met Iga Sarzyńska, and hasn’t really stopped talking about it since.",
-        "Tak, piernik, w świątecznym tygodniu. Wybaczcie. Ale jeden z nas pojechał do Torunia, poznał Igę Sarzyńską i od tamtej pory właściwie nie mówi o niczym innym."],
-  ["p", "Toruń has been baking the stuff since the Middle Ages, and most Poles have brought a box home from a school trip. Iga is a confectioner, and when she visited she left with what she calls <em lang=\"pl\">niedosyt</em>, that feeling of still being a bit hungry after dinner. She couldn’t find enough really good gingerbread in the city that’s famous for it.",
-        "Toruń piecze pierniki od średniowiecza, a większość Polaków przywiozła kiedyś do domu pudełko z wycieczki szkolnej. Iga jest cukierniczką i po wizycie w Toruniu wyjechała z uczuciem, które nazywa <em>niedosytem</em>. W mieście, które z piernika słynie, nie mogła znaleźć wystarczająco dużo naprawdę dobrego piernika."],
-  ["p", "In 2019 she moved there with her husband, Maciej Komorowski, and they started Iga Sarzyńska Wzrusza Toruń. It means “Iga Sarzyńska Moves Toruń”, which is a better joke when you remember that Copernicus came from there.",
-        "W 2019 roku przeprowadziła się tam z mężem, Maciejem Komorowskim, i razem założyli Iga Sarzyńska Wzrusza Toruń. Nazwa bawi jeszcze bardziej, kiedy przypomnisz sobie, że to z Torunia pochodził ten, który ruszył Ziemię."],
-  ["p", "If you can get through the door this week, go. The icing is as fine as lace, artists make the collages for the boxes, and the shop is somewhere between a film set and Liberty London. It’s very hard to leave with only one thing.",
-        "Jeśli w tym tygodniu uda ci się przecisnąć przez drzwi, idź. Lukier jest delikatny jak koronka, kolaże na pudełka tworzą artyści, a sklep jest czymś pomiędzy planem filmowym a Liberty London. Bardzo trudno wyjść z jedną rzeczą."],
-  ["p", "They’ve never gone after the older gingerbread brands. They just made something so lovely that a lot of what’s sold nearby now looks like a souvenir.",
-        "Nigdy nie walczyli ze starszymi markami piernikowymi. Po prostu zrobili coś tak pięknego, że sporo z tego, co sprzedaje się w okolicy, wygląda teraz jak pamiątka z wycieczki."],
-  ["p", "Locals buy it as well as tourists, and orders go out across Europe. One iced angel costs 24.90 złoty. Sales have grown from 4.5 million złoty in 2021 to 10.6 million in 2025, with 2.4 million in profit and a team of 24. We’d like to meet their accountant.",
-        "Kupują tu nie tylko turyści, ale i mieszkańcy, a zamówienia jadą do całej Europy. Jeden lukrowany aniołek kosztuje 24,90 zł. Sprzedaż wzrosła z 4,5 mln zł w 2021 roku do 10,6 mln zł w 2025, przy 2,4 mln zł zysku i zespole 24 osób. Chętnie poznalibyśmy ich księgowego."],
-
-  ["h", "One building, one biscuit", "Jedna kamienica, jeden piernik"],
-  ["p", "A tenement in Warsaw and a biscuit in Toruń don’t have much in common, but the work was the same. Somebody took an old thing with good bones and put an unreasonable amount of love, craft and story into it. They charged what it was worth, and a new crowd turned up.",
-        "Kamienica w Warszawie i piernik w Toruniu nie mają ze sobą wiele wspólnego, ale praca była ta sama. Ktoś wziął starą rzecz z solidnym szkieletem i włożył w nią nierozsądnie dużo miłości, rzemiosła i opowieści. Wycenił ją na tyle, ile była warta, i przyszli zupełnie nowi ludzie."],
-  ["p", "It’s really just the four Ps, which most of us learned in our first week and then forgot. Iga’s product is beautiful and she isn’t shy about the price. Her shops are on the main streets of the old town. Most of her promotion leaves the shop in a gift box.",
-        "To w gruncie rzeczy zwykłe 4P, których większość z nas nauczyła się w pierwszym tygodniu pracy, a potem o nich zapomniała. Produkt Igi jest piękny, a ona nie wstydzi się ceny. Jej sklepy stoją przy głównych ulicach starówki. Większość jej promocji wychodzi ze sklepu w pudełku na prezent."],
-  ["p", "And it works at 24.90 złoty as well as it does at 17 million.",
-        "I działa to tak samo przy 24,90 zł, jak przy 17 milionach."],
-  ["p", "Rob Campbell and Martin Weigel once told our industry that “strategy is constipated, imagination is the laxative”. It’s a horrible image and they’re right. No spreadsheet was ever going to suggest making a biscuit that beautiful and then selling it like fine perfume.",
-        "Rob Campbell i Martin Weigel powiedzieli kiedyś naszej branży, że „strategia cierpi na zaparcia, a wyobraźnia jest środkiem przeczyszczającym”. To okropne porównanie i mają rację. Żaden arkusz kalkulacyjny nigdy nie podpowiedziałby, żeby zrobić tak piękny piernik, a potem sprzedawać go jak luksusowe perfumy."],
-
-  ["h", "See what others can’t", "Zobacz to, czego inni nie widzą"],
-  ["p", "Plenty of people walked past Foksal and saw a ruin. They weren’t wrong, it was one. The hard part is seeing what it could be, and it’s even harder when the ruin is yours.",
-        "Mnóstwo ludzi przechodziło obok Foksal i widziało ruinę. Nie mylili się, to była ruina. Trudne jest zobaczyć, czym mogłaby się stać, a jeszcze trudniejsze, kiedy ta ruina jest twoja."],
-  ["p", "After twenty years you stop noticing the recipe, or the workshop, or the odd way your founder insisted on doing things. A good brand architect walks in and asks about exactly that.",
-        "Po dwudziestu latach przestajesz zauważać recepturę, warsztat albo dziwny sposób, w jaki założyciel upierał się coś robić. Dobry architekt marki wchodzi do firmy i pyta właśnie o to."],
-  ["p", "It helps to be from somewhere else. We both married into Poland, so we would say that. But Iga isn’t from Toruń either, and she could see there was a level above what the city was offering. Four years after she moved there, the mayor gave her brand the Made in Toruń certificate.",
-        "Pomaga, jeśli jest się skądinąd. Obaj wżeniliśmy się w Polskę, więc nic dziwnego, że tak mówimy. Ale Iga też nie jest z Torunia, a zobaczyła, że można wejść poziom wyżej niż to, co oferowało miasto. Cztery lata po jej przeprowadzce prezydent miasta przyznał jej marce certyfikat Made in Toruń."],
-  ["p", "The person who told the story best wasn’t Iga, though. It was someone who works for her. They talked about what the company has done in Toruń, and for Toruń, and how hard it’s been, and you could tell they were proud to be part of it. We’d love to hear more of that in Polish companies. You can’t write it into a brief, but customers notice.",
-        "Najlepiej opowiedziała tę historię jednak nie Iga, tylko osoba, która u niej pracuje. Mówiła o tym, co firma zrobiła w Toruniu i dla Torunia, i jak trudne to było, i widać było, że jest dumna, że jest tego częścią. Chcielibyśmy słyszeć tego więcej w polskich firmach. Nie da się tego wpisać do briefu, ale klienci to zauważają."],
-
-  ["h", "Hard hats on", "Kaski na głowy"],
-  ["p", "Four things to do in January, before you brief anyone.",
-        "Cztery rzeczy do zrobienia w styczniu, zanim komukolwiek dasz brief."],
-  ["ol", [
-    ["Find the bones.", "What problem did you solve for people better than anyone, before you started copying the competition?",
-     "Znajdź szkielet.", "Jaki problem twoja firma rozwiązywała lepiej niż ktokolwiek, zanim zaczęła kopiować konkurencję?"],
-    ["Pick a stranger.", "Choose someone who doesn’t buy from you yet, and make something they’d cross the country for.",
-     "Wybierz kogoś obcego.", "Wybierz kogoś, kto jeszcze od ciebie nie kupuje, i zrób coś, dla czego przejechałby cały kraj."],
-    ["Do the stairwell.", "Most companies stop at the front. Sort out the box, the invoice and whoever answers the phone.",
-     "Zrób klatkę schodową.", "Większość firm zatrzymuje się na fasadzie. Zadbaj o pudełko, fakturę i o to, kto odbiera telefon."],
-    ["Price it like you’re proud of it.", "If the number makes you blush, the work isn’t finished.",
-     "Wyceń to z dumą.", "Jeśli na widok tej kwoty się rumienisz, praca nie jest skończona."]
-  ]],
-
-  ["h", "Do the whole street", "Odnów całą ulicę"],
-  ["p", "There’s a photo we keep going back to, of three tenements in a row. The one in the middle has been restored, and the two either side are still black with soot.",
-        "Jest takie zdjęcie, do którego ciągle wracamy: trzy kamienice w rzędzie. Środkowa jest odnowiona, a dwie po bokach wciąż są czarne od sadzy."],
-  ["fig", {"name": "soot-tenements", "w": 480, "h": 640,
+    "alt_pl": "Ulica Foksal w Warszawie: kamienica zabita deskami i pokryta graffiti w 2012 roku i ten sam budynek dziś, po renowacji"
+   }
+  ],
+  [
+   "p",
+   "In 2012, when one of us was in Poland for the Euros, Foksal 13 in central Warsaw was a mess. The windows were boarded up and there was graffiti all over the ground floor. A few years later, with the builders still in, someone paid more than 17 million złoty for two apartments in the restored pair at 13 and 15. That works out at over 36,000 złoty a square metre.",
+   "W 2012 roku, kiedy jeden z nas przyjechał do Polski na Euro, kamienica przy Foksal 13 w centrum Warszawy była w opłakanym stanie. Okna były zabite deskami, a cały parter pokrywało graffiti. Kilka lat później, kiedy budowlańcy wciąż jeszcze pracowali, ktoś zapłacił ponad 17 milionów złotych za dwa mieszkania w odnowionej parze kamienic pod numerami 13 i 15. To ponad 36 000 złotych za metr kwadratowy."
+  ],
+  [
+   "p",
+   "We keep coming back to that. It’s the same address, and the sort of people who would have walked straight past were suddenly spending millions to live there.",
+   "Wciąż do tego wracamy. Ten sam adres, a ludzie, którzy kiedyś przeszliby obok bez zatrzymania, nagle wydawali miliony, żeby tam zamieszkać."
+  ],
+  [
+   "p",
+   "If you run a brand, it’s probably close to what you’ve been asked for in 2027: new customers, at a better price, for something you already own.",
+   "Jeśli zarządzasz marką, to pewnie coś bardzo podobnego do tego, czego oczekuje się od ciebie w 2027 roku: nowych klientów, po lepszej cenie, za coś, co już masz."
+  ],
+  [
+   "h",
+   "It had already been redesigned",
+   "Już raz ją unowocześniono"
+  ],
+  [
+   "p",
+   "The funny thing is that Foksal 13 had been modernised once before. In the 1930s Jan Wedel, of the chocolate, had all the ornament stripped off to bring it up to date. It probably looked terrific. By 2012 it was boarded up all the same.",
+   "Zabawne jest to, że Foksal 13 była już raz modernizowana. W latach 30. Jan Wedel, ten od czekolady, kazał skuć z niej wszystkie zdobienia, żeby wyglądała nowocześnie. Pewnie wyglądała świetnie. A w 2012 roku i tak stała zabita deskami."
+  ],
+  [
+   "p",
+   "The new front is gorgeous, and a sculptor modelled the figures for it in clay. But nobody spends that kind of money on a front. They were also buying the painted staircases, which were restored too, and the chance to live where Warsaw’s aristocracy used to.",
+   "Nowa fasada jest przepiękna, a figury do niej rzeźbiarz wymodelował w glinie. Ale nikt nie wydaje takich pieniędzy na samą fasadę. Kupujący płacili też za malowane klatki schodowe, które również odnowiono, i za możliwość zamieszkania tam, gdzie kiedyś mieszkała warszawska arystokracja."
+  ],
+  [
+   "p",
+   "Our industry has plenty of decorators, who make a brand look nicer to the customers it already has. We think Poland needs more brand architects, who bring in customers it’s never had and give them a reason to pay more.",
+   "W naszej branży nie brakuje dekoratorów, dzięki którym marka ładniej wygląda w oczach klientów, których już ma. Uważamy, że Polska potrzebuje więcej architektów marki, którzy przyprowadzają klientów, jakich firma nigdy nie miała, i dają im powód, żeby zapłacili więcej."
+  ],
+  [
+   "p",
+   "Suggest that to a Polish board and you’ll often hear <em lang=\"pl\">nie teraz</em>. Not now, let’s do the logo first. So the logo gets done, and whatever was actually interesting about the company stays in the basement.",
+   "Zaproponuj to polskiemu zarządowi, a często usłyszysz: <em>nie teraz</em>, najpierw zróbmy logo. Więc powstaje logo, a wszystko, co w firmie było naprawdę ciekawe, zostaje w piwnicy."
+  ],
+  [
+   "h",
+   "The gingerbread architect",
+   "Architektka piernika"
+  ],
+  [
+   "p",
+   "Yes, gingerbread, in Christmas week. Sorry. But one of us went to Toruń, met Iga Sarzyńska, and hasn’t really stopped talking about it since.",
+   "Tak, piernik, w świątecznym tygodniu. Wybaczcie. Ale jeden z nas pojechał do Torunia, poznał Igę Sarzyńską i od tamtej pory właściwie nie mówi o niczym innym."
+  ],
+  [
+   "p",
+   "Toruń has been baking the stuff since the Middle Ages, and most Poles have brought a box home from a school trip. Iga is a confectioner, and when she visited she left with what she calls <em lang=\"pl\">niedosyt</em>, that feeling of still being a bit hungry after dinner. She couldn’t find enough really good gingerbread in the city that’s famous for it.",
+   "Toruń piecze pierniki od średniowiecza, a większość Polaków przywiozła kiedyś do domu pudełko z wycieczki szkolnej. Iga jest cukierniczką i po wizycie w Toruniu wyjechała z uczuciem, które nazywa <em>niedosytem</em>. W mieście, które z piernika słynie, nie mogła znaleźć wystarczająco dużo naprawdę dobrego piernika."
+  ],
+  [
+   "p",
+   "In 2019 she moved there with her husband, Maciej Komorowski, and they started Iga Sarzyńska Wzrusza Toruń. It means “Iga Sarzyńska Moves Toruń”, which is a better joke when you remember that Copernicus came from there.",
+   "W 2019 roku przeprowadziła się tam z mężem, Maciejem Komorowskim, i razem założyli Iga Sarzyńska Wzrusza Toruń. Nazwa bawi jeszcze bardziej, kiedy przypomnisz sobie, że to z Torunia pochodził ten, który ruszył Ziemię."
+  ],
+  [
+   "fig",
+   {
+    "name": "torun-gingerbread",
+    "w": 2132,
+    "h": 960,
+    "wide": true,
+    "alt": "Iga Sarzyńska Wzrusza Toruń: a shop front in Toruń, a box of iced gingerbread and the shop inside",
+    "alt_pl": "Iga Sarzyńska Wzrusza Toruń: witryna sklepu w Toruniu, pudełko lukrowanych pierników i wnętrze sklepu"
+   }
+  ],
+  [
+   "p",
+   "If you can get through the door this week, go. The icing is as fine as lace, artists make the collages for the boxes, and the shop is somewhere between a film set and Liberty London. It’s very hard to leave with only one thing.",
+   "Jeśli w tym tygodniu uda ci się przecisnąć przez drzwi, idź. Lukier jest delikatny jak koronka, kolaże na pudełka tworzą artyści, a sklep jest czymś pomiędzy planem filmowym a Liberty London. Bardzo trudno wyjść z jedną rzeczą."
+  ],
+  [
+   "p",
+   "They’ve never gone after the older gingerbread brands. They just made something so lovely that a lot of what’s sold nearby now looks like a souvenir.",
+   "Nigdy nie walczyli ze starszymi markami piernikowymi. Po prostu zrobili coś tak pięknego, że sporo z tego, co sprzedaje się w okolicy, wygląda teraz jak pamiątka z wycieczki."
+  ],
+  [
+   "p",
+   "Locals buy it as well as tourists, and orders go out across Europe. One iced angel costs 24.90 złoty. Sales have grown from 4.5 million złoty in 2021 to 10.6 million in 2025, with 2.4 million in profit and a team of 24. We’d like to meet their accountant.",
+   "Kupują tu nie tylko turyści, ale i mieszkańcy, a zamówienia jadą do całej Europy. Jeden lukrowany aniołek kosztuje 24,90 zł. Sprzedaż wzrosła z 4,5 mln zł w 2021 roku do 10,6 mln zł w 2025, przy 2,4 mln zł zysku i zespole 24 osób. Chętnie poznalibyśmy ich księgowego."
+  ],
+  [
+   "h",
+   "One building, one biscuit",
+   "Jedna kamienica, jeden piernik"
+  ],
+  [
+   "p",
+   "A tenement in Warsaw and a biscuit in Toruń don’t have much in common, but the work was the same. Somebody took an old thing with good bones and put an unreasonable amount of love, craft and story into it. They charged what it was worth, and a new crowd turned up.",
+   "Kamienica w Warszawie i piernik w Toruniu nie mają ze sobą wiele wspólnego, ale praca była ta sama. Ktoś wziął starą rzecz z solidnym szkieletem i włożył w nią nierozsądnie dużo miłości, rzemiosła i opowieści. Wycenił ją na tyle, ile była warta, i przyszli zupełnie nowi ludzie."
+  ],
+  [
+   "p",
+   "It’s really just the four Ps, which most of us learned in our first week and then forgot. Iga’s product is beautiful and she isn’t shy about the price. Her shops are on the main streets of the old town. Most of her promotion leaves the shop in a gift box.",
+   "To w gruncie rzeczy zwykłe 4P, których większość z nas nauczyła się w pierwszym tygodniu pracy, a potem o nich zapomniała. Produkt Igi jest piękny, a ona nie wstydzi się ceny. Jej sklepy stoją przy głównych ulicach starówki. Większość jej promocji wychodzi ze sklepu w pudełku na prezent."
+  ],
+  [
+   "p",
+   "And it works at 24.90 złoty as well as it does at 17 million.",
+   "I działa to tak samo przy 24,90 zł, jak przy 17 milionach."
+  ],
+  [
+   "p",
+   "Rob Campbell and Martin Weigel once told our industry that “strategy is constipated, imagination is the laxative”. It’s a horrible image and they’re right. No spreadsheet was ever going to suggest making a biscuit that beautiful and then selling it like fine perfume.",
+   "Rob Campbell i Martin Weigel powiedzieli kiedyś naszej branży, że „strategia cierpi na zaparcia, a wyobraźnia jest środkiem przeczyszczającym”. To okropne porównanie i mają rację. Żaden arkusz kalkulacyjny nigdy nie podpowiedziałby, żeby zrobić tak piękny piernik, a potem sprzedawać go jak luksusowe perfumy."
+  ],
+  [
+   "h",
+   "See what others can’t",
+   "Zobacz to, czego inni nie widzą"
+  ],
+  [
+   "p",
+   "Plenty of people walked past Foksal and saw a ruin. They weren’t wrong, it was one. The hard part is seeing what it could be, and it’s even harder when the ruin is yours.",
+   "Mnóstwo ludzi przechodziło obok Foksal i widziało ruinę. Nie mylili się, to była ruina. Trudne jest zobaczyć, czym mogłaby się stać, a jeszcze trudniejsze, kiedy ta ruina jest twoja."
+  ],
+  [
+   "p",
+   "After twenty years you stop noticing the recipe, or the workshop, or the odd way your founder insisted on doing things. A good brand architect walks in and asks about exactly that.",
+   "Po dwudziestu latach przestajesz zauważać recepturę, warsztat albo dziwny sposób, w jaki założyciel upierał się coś robić. Dobry architekt marki wchodzi do firmy i pyta właśnie o to."
+  ],
+  [
+   "p",
+   "It helps to be from somewhere else. We both married into Poland, so we would say that. But Iga isn’t from Toruń either, and she could see there was a level above what the city was offering. Four years after she moved there, the mayor gave her brand the Made in Toruń certificate.",
+   "Pomaga, jeśli jest się skądinąd. Obaj wżeniliśmy się w Polskę, więc nic dziwnego, że tak mówimy. Ale Iga też nie jest z Torunia, a zobaczyła, że można wejść poziom wyżej niż to, co oferowało miasto. Cztery lata po jej przeprowadzce prezydent miasta przyznał jej marce certyfikat Made in Toruń."
+  ],
+  [
+   "p",
+   "The person who told the story best wasn’t Iga, though. It was someone who works for her. They talked about what the company has done in Toruń, and for Toruń, and how hard it’s been, and you could tell they were proud to be part of it. We’d love to hear more of that in Polish companies. You can’t write it into a brief, but customers notice.",
+   "Najlepiej opowiedziała tę historię jednak nie Iga, tylko osoba, która u niej pracuje. Mówiła o tym, co firma zrobiła w Toruniu i dla Torunia, i jak trudne to było, i widać było, że jest dumna, że jest tego częścią. Chcielibyśmy słyszeć tego więcej w polskich firmach. Nie da się tego wpisać do briefu, ale klienci to zauważają."
+  ],
+  [
+   "h",
+   "Hard hats on",
+   "Kaski na głowy"
+  ],
+  [
+   "p",
+   "Four things to do in January, before you brief anyone.",
+   "Cztery rzeczy do zrobienia w styczniu, zanim komukolwiek dasz brief."
+  ],
+  [
+   "ol",
+   [
+    [
+     "Find the bones.",
+     "What problem did you solve for people better than anyone, before you started copying the competition?",
+     "Znajdź szkielet.",
+     "Jaki problem twoja firma rozwiązywała lepiej niż ktokolwiek, zanim zaczęła kopiować konkurencję?"
+    ],
+    [
+     "Pick a stranger.",
+     "Choose someone who doesn’t buy from you yet, and make something they’d cross the country for.",
+     "Wybierz kogoś obcego.",
+     "Wybierz kogoś, kto jeszcze od ciebie nie kupuje, i zrób coś, dla czego przejechałby cały kraj."
+    ],
+    [
+     "Do the stairwell.",
+     "Most companies stop at the front. Sort out the box, the invoice and whoever answers the phone.",
+     "Zrób klatkę schodową.",
+     "Większość firm zatrzymuje się na fasadzie. Zadbaj o pudełko, fakturę i o to, kto odbiera telefon."
+    ],
+    [
+     "Price it like you’re proud of it.",
+     "If the number makes you blush, the work isn’t finished.",
+     "Wyceń to z dumą.",
+     "Jeśli na widok tej kwoty się rumienisz, praca nie jest skończona."
+    ]
+   ]
+  ],
+  [
+   "h",
+   "Do the whole street",
+   "Odnów całą ulicę"
+  ],
+  [
+   "p",
+   "There’s a photo we keep going back to, of three tenements in a row. The one in the middle has been restored, and the two either side are still black with soot.",
+   "Jest takie zdjęcie, do którego ciągle wracamy: trzy kamienice w rzędzie. Środkowa jest odnowiona, a dwie po bokach wciąż są czarne od sadzy."
+  ],
+  [
+   "fig",
+   {
+    "name": "soot-tenements",
+    "w": 480,
+    "h": 640,
     "alt": "A row of tenements black with soot, and the same row with the one in the middle restored",
-    "alt_pl": "Rząd kamienic czarnych od sadzy i ten sam rząd z odnowioną środkową kamienicą"}],
-  ["p", "It looks a lot like Polish business to us. One company has done the work, and its neighbours, with bones just as good, haven’t started yet.",
-        "Bardzo przypomina nam to polski biznes. Jedna firma wykonała tę pracę, a jej sąsiedzi, z równie solidnym szkieletem, jeszcze nie zaczęli."],
-  ["p", "We wouldn’t bet against them. Włókiennicza in Łódź was a street with a terrible reputation. Six years, 13 tenements and 223 council flats later, people share pictures of it online with <em lang=\"pl\">było</em> stamped on one half and <em lang=\"pl\">jest</em> on the other. Was, and is.",
-        "Nie stawialibyśmy przeciwko nim. Włókiennicza w Łodzi była ulicą o fatalnej reputacji. Sześć lat, 13 kamienic i 223 mieszkania komunalne później ludzie wrzucają do sieci jej zdjęcia z napisem <em>było</em> na jednej połowie i <em>jest</em> na drugiej."],
-  ["fig", {"name": "lodz-bylo-jest", "w": 800, "h": 999,
+    "alt_pl": "Rząd kamienic czarnych od sadzy i ten sam rząd z odnowioną środkową kamienicą"
+   }
+  ],
+  [
+   "p",
+   "It looks a lot like Polish business to us. One company has done the work, and its neighbours, with bones just as good, haven’t started yet.",
+   "Bardzo przypomina nam to polski biznes. Jedna firma wykonała tę pracę, a jej sąsiedzi, z równie solidnym szkieletem, jeszcze nie zaczęli."
+  ],
+  [
+   "p",
+   "We wouldn’t bet against them. Włókiennicza in Łódź was a street with a terrible reputation. Six years, 13 tenements and 223 council flats later, people share pictures of it online with <em lang=\"pl\">było</em> stamped on one half and <em lang=\"pl\">jest</em> on the other. Was, and is.",
+   "Nie stawialibyśmy przeciwko nim. Włókiennicza w Łodzi była ulicą o fatalnej reputacji. Sześć lat, 13 kamienic i 223 mieszkania komunalne później ludzie wrzucają do sieci jej zdjęcia z napisem <em>było</em> na jednej połowie i <em>jest</em> na drugiej."
+  ],
+  [
+   "p",
+   "What gets us is how little fuss anyone makes about it. Warsaw’s Old Town was rebuilt with the help of old paintings, and now people go there for an ice cream. On Foksal, somebody is probably carrying their shopping up a staircase that was behind boards in 2012. In Toruń, you can buy an angel iced as finely as lace and eat it on the tram home.",
+   "Najbardziej ujmuje nas to, jak mało ktokolwiek robi z tego hałasu. Warszawskie Stare Miasto odbudowano między innymi na podstawie starych obrazów, a dziś ludzie chodzą tam na lody. Na Foksal ktoś pewnie właśnie wnosi zakupy po schodach, które w 2012 roku kryły się za deskami. W Toruniu możesz kupić aniołka z lukrem delikatnym jak koronka i zjeść go w tramwaju w drodze do domu."
+  ],
+  [
+   "p",
+   "Mention any of this to a Pole and you’ll probably get a shrug. <em lang=\"pl\">Normalka</em>, they’ll say. Nothing special.",
+   "Wspomnij o tym któremukolwiek Polakowi, a pewnie wzruszy ramionami. <em>Normalka</em>, powie. Nic specjalnego."
+  ],
+  [
+   "h",
+   "Welcome to Poland, where the improbable is ordinary.",
+   "Witamy w Polsce, gdzie nieprawdopodobne jest codziennością."
+  ],
+  [
+   "p",
+   "That’s what we mean by hoptimism. You look at something everyone else has given up on, and you can already picture it on an ordinary Tuesday, full of people.",
+   "Tym właśnie jest dla nas hoptymizm. Patrzysz na coś, na czym wszyscy inni już postawili krzyżyk, i już widzisz to w zwykły wtorek, pełne ludzi."
+  ],
+  [
+   "p",
+   "So if you run a company here, have a proper look round it over Christmas. The improbable thing is probably in there already, under a few coats of paint. It just needs some imagination, and an unreasonable amount of love, craft and story.",
+   "Jeśli więc prowadzisz firmę w Polsce, rozejrzyj się po niej porządnie w te święta. To nieprawdopodobne pewnie już tam jest, pod kilkoma warstwami farby. Potrzeba tylko trochę wyobraźni i nierozsądnie dużo miłości, rzemiosła i opowieści."
+  ],
+  [
+   "p",
+   "Happy New Year.",
+   "Szczęśliwego Nowego Roku."
+  ],
+  [
+   "sign",
+   "Hop.",
+   "Hop."
+  ],
+  [
+   "fig",
+   {
+    "name": "lodz-bylo-jest",
+    "w": 800,
+    "h": 999,
     "alt": "Włókiennicza Street in Łódź before and after its restoration, marked było (was) and jest (is)",
-    "alt_pl": "Ulica Włókiennicza w Łodzi przed renowacją i po niej, z napisami było i jest"}],
-  ["p", "What gets us is how little fuss anyone makes about it. Warsaw’s Old Town was rebuilt with the help of old paintings, and now people go there for an ice cream. On Foksal, somebody is probably carrying their shopping up a staircase that was behind boards in 2012. In Toruń, you can buy an angel iced as finely as lace and eat it on the tram home.",
-        "Najbardziej ujmuje nas to, jak mało ktokolwiek robi z tego hałasu. Warszawskie Stare Miasto odbudowano między innymi na podstawie starych obrazów, a dziś ludzie chodzą tam na lody. Na Foksal ktoś pewnie właśnie wnosi zakupy po schodach, które w 2012 roku kryły się za deskami. W Toruniu możesz kupić aniołka z lukrem delikatnym jak koronka i zjeść go w tramwaju w drodze do domu."],
-  ["p", "Mention any of this to a Pole and you’ll probably get a shrug. <em lang=\"pl\">Normalka</em>, they’ll say. Nothing special.",
-        "Wspomnij o tym któremukolwiek Polakowi, a pewnie wzruszy ramionami. <em>Normalka</em>, powie. Nic specjalnego."],
-
-  ["h", "Welcome to Poland, where the improbable is ordinary.", "Witamy w Polsce, gdzie nieprawdopodobne jest codziennością."],
-  ["p", "That’s what we mean by hoptimism. You look at something everyone else has given up on, and you can already picture it on an ordinary Tuesday, full of people.",
-        "Tym właśnie jest dla nas hoptymizm. Patrzysz na coś, na czym wszyscy inni już postawili krzyżyk, i już widzisz to w zwykły wtorek, pełne ludzi."],
-  ["p", "So if you run a company here, have a proper look round it over Christmas. The improbable thing is probably in there already, under a few coats of paint. It just needs some imagination, and an unreasonable amount of love, craft and story.",
-        "Jeśli więc prowadzisz firmę w Polsce, rozejrzyj się po niej porządnie w te święta. To nieprawdopodobne pewnie już tam jest, pod kilkoma warstwami farby. Potrzeba tylko trochę wyobraźni i nierozsądnie dużo miłości, rzemiosła i opowieści."],
-  ["p", "Happy New Year.", "Szczęśliwego Nowego Roku."],
-  ["sign", "Hop.", "Hop."],
-  ["tag", "Phil Jacobson and David Anson are the founders of HOP, a brand strategy consultancy in Poland, and its publishing arm, House of Poland.",
-          "Phil Jacobson i David Anson są założycielami HOP, firmy doradczej w zakresie strategii marki działającej w Polsce, oraz jej działu wydawniczego, House of Poland."]
+    "alt_pl": "Ulica Włókiennicza w Łodzi przed renowacją i po niej, z napisami było i jest"
+   }
+  ],
+  [
+   "tag",
+   "Phil Jacobson and David Anson are the founders of HOP, a brand strategy consultancy in Poland, and its publishing arm, House of Poland.",
+   "Phil Jacobson i David Anson są założycielami HOP, firmy doradczej w zakresie strategii marki działającej w Polsce, oraz jej działu wydawniczego, House of Poland."
+  ]
  ]
 }

@@ -308,6 +308,11 @@ def tit(t, it):
     return e(body[:i]) + '<em>' + e(it) + '</em>' + e(body[i+len(it):]) + ('<span class="tdot">.</span>' if t.endswith('.') else '')
 def fig(f):
     w, h, n = f['w'], f['h'], f['name']
+    if f.get('wide'):
+        ws = lambda ext: ', '.join(f'/assets/img/r/{n}-{x}.{ext} {x}w' for x in (800, 1200, 1600, 2132))
+        szs = '(min-width: 1024px) 720px, calc(100vw - 48px)'
+        return (f'<figure class="art-fig"><picture><source type="image/avif" srcset="{ws("avif")}" sizes="{szs}"><source type="image/webp" srcset="{ws("webp")}" sizes="{szs}">'
+                f'<img src="/assets/img/r/{n}-1200.jpg" srcset="{ws("jpg")}" sizes="{szs}" alt="{html.escape(f["alt"])}" data-alt-pl="{html.escape(f["alt_pl"])}" width="{w}" height="{h}" loading="lazy" decoding="async"></picture></figure>')
     return (f'<figure class="art-fig art-fig--tall"><picture><source type="image/avif" srcset="/assets/img/r/{n}-{w}.avif"><source type="image/webp" srcset="/assets/img/r/{n}-{w}.webp">'
             f'<img src="/assets/img/r/{n}-{w}.jpg" alt="{html.escape(f["alt"])}" data-alt-pl="{html.escape(f["alt_pl"])}" width="{w}" height="{h}" loading="lazy" decoding="async"></picture></figure>')
 def body3(lang):
@@ -341,8 +346,7 @@ main = f"""<main id="main" class="art" data-page="articles">
       <div class="art-meta"><p class="lbl">{both(e(H3['by']['en']), e(H3['by']['pl']))} · <time datetime="{H3['date']}">{both('23 December 2026', '23 grudnia 2026')}</time> · {both(f'{H3_MINS} min read', f'{H3_MINS_PL} min czytania')}</p></div>
     </div>
   </header>
-  <div class="s art-body">
-    {hero3}
+  <div class="s art-body art-body--nohero">
     <div class="wrap art-grid">
       <nav class="art-toc" aria-label="In this article">
         <p class="lbl">In this article</p>
