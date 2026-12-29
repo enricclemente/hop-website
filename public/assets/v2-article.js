@@ -27,7 +27,7 @@
     var p = Math.min(1, Math.max(0, (vh * 0.35 - r.top) / (r.height - vh * 0.35)));
     if (bar) bar.style.width = (p * 100).toFixed(1) + "%";
     var cur = -1;
-    heads.forEach(function (h, i) { if (h && h.getBoundingClientRect().top < vh * 0.35) cur = i; });
+    heads.forEach(function (h, i) { if (h && h.getClientRects().length && h.getBoundingClientRect().top < vh * 0.35) cur = i; });
     links.forEach(function (a, i) { if (i === cur) a.setAttribute("aria-current", "true"); else a.removeAttribute("aria-current"); });
   }
   window.addEventListener("scroll", function () { if (!tick) { tick = true; requestAnimationFrame(update); } }, { passive: true });

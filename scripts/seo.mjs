@@ -212,6 +212,8 @@ function articleHead(html, slug, origin, indexable) {
   const cmsOg = html.match(/<meta name="hop-og" content="([^"]+)" data-alt="([^"]*)">/)
   const img = cmsOg
     ? {src: cmsOg[1].replace(/&amp;/g, '&'), w: 1200, h: 630, alt: cmsOg[2].replace(/&amp;/g, '&').replace(/&quot;/g, '"'), abs: true}
+    : slug === 'season-to-be-hoptimistic'
+    ? {src: '/assets/og-hoptimistic.jpg', w: 1200, h: 630, alt: 'Iced gingerbread from Iga Sarzyńska Wzrusza Toruń'}
     : slug === 'say-hop'
     ? {src: '/assets/og-say-hop.jpg', w: 1200, h: 630, alt: 'A ski jumper in full flight, in ivory on HOP red'}
     : slug === 'why-were-here'

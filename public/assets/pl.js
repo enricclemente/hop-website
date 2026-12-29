@@ -194,6 +194,10 @@ window.HOP_PL = {
 "Say": "Powiedzcie",
 "Why we’re": "Dlaczego tu",
 "here": "jesteśmy",
+"It’s the season to be": "Sezon na",
+"hoptimistic": "hoptymizm",
+"Poland’s best rebrand has been going on for years, on streets you probably walk down. We think brand people should copy it.": "Najlepszy rebranding w Polsce trwa od lat, na ulicach, którymi pewnie chodzisz na co dzień. Uważamy, że ludzie od marek powinni go skopiować.",
+"23 December 2026 · 5 min read": "23 grudnia 2026 · 5 min czytania",
 "Two brand strategists who married into Poland, and why we think Poland is next.": "Dwóch strategów marki, którzy wżenili się w Polskę, i dlaczego uważamy, że teraz kolej na Polskę.",
 "11 November 2026 · 2 min read": "11 listopada 2026 · 2 min czytania",
 "Relax. You’ve already done the hard part. A letter to the founders, CEOs and boards of Poland’s best companies.": "Wyluzuj. Najtrudniejsze masz już za sobą. List do założycieli, prezesów i zarządów najlepszych polskich firm.",
@@ -288,5 +292,7 @@ window.HOP_PL = {
 "Most agencies sell a function: a logo, a campaign, a media plan. We sell an idea: one big, brave story about who you are, built to travel and put behind everything you do.": "Większość agencji sprzedaje składowe marki: logo, kampanię, plan mediowy. My sprzedajemy ideę: jedną wielką, odważną opowieść o tym, kim jesteście, zbudowaną tak, by oddziaływała szeroko i stanowiącą fundament wszystkiego, co robicie.",
 "We’re outsiders who chose to be insiders. That’s the point. We can see what you’re too close to see, and we care too much to stay polite about it.": "Przyszliśmy z zewnątrz, ale wybraliśmy bycie częścią Waszego świata. I właśnie o to chodzi. Widzimy to, czego Wy z bliska możecie nie dostrzegać, ale zależy nam na tym zbyt mocno, żeby owijać w bawełnę.",
 "We’re launching HOP on 11 November, Poland’s Independence Day. It felt like the right day to say hop.": "HOP startuje 11 listopada, w Narodowe Święto Niepodległości. Uznaliśmy, że to najlepszy dzień, żeby powiedzieć „Hop!”.",
-"· 2 min read": "· 2 min czytania"
+"· 2 min read": "· 2 min czytania",
+"23 December 2026": "23 grudnia 2026",
+"· 5 min read": "· 5 min czytania"
 };

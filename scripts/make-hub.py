@@ -40,13 +40,20 @@ def pl(en, plt):
 def words_of(x): return len(json.dumps(x, ensure_ascii=False).split())
 SAY_MINS = max(1, round(words_of(C['say']['en']) / 230))
 ABOUT_MINS = max(1, round(words_of(C['about']['en']) / 230))
+H3 = json.load(open(os.path.join(ROOT, 'scripts', 'article_hoptimistic.json'), encoding='utf8'))
+def _txt(x): return re.sub(r'<[^>]+>', '', x)
+def _words(lang): return sum(len(_txt(b[1] if lang == 'en' else b[2]).split()) for b in H3['blocks'] if b[0] == 'p') + sum(len((i[0] + ' ' + i[1] if lang == 'en' else i[2] + ' ' + i[3]).split()) for b in H3['blocks'] if b[0] == 'ol' for i in b[1])
+H3_MINS, H3_MINS_PL = max(1, round(_words('en') / 230)), max(1, round(_words('pl') / 230))
 REAL = [
+  dict(slug=H3['slug'], n='03', img=H3['hero']['name'], ih=round(800 * H3['hero']['h'] / H3['hero']['w']), topic=H3['topic'], title=H3['title']['en'], it=H3['title']['it'], ex=H3['dek']['en'],
+       ex_pl=H3['dek']['pl'], date=H3['date'], dlabel='23 December 2026', dlabel_pl='23 grudnia 2026', mins=H3_MINS),
   dict(slug='why-were-here', n='01', img='founders', ih=533, topic='About', title='Why we’re here.', it='here', ex='Two brand strategists who married into Poland, and why we think Poland is next.',
        ex_pl='Dwóch strategów marki, którzy wżenili się w Polskę, i dlaczego uważamy, że teraz kolej na Polskę.', date='2026-11-11', dlabel='11 November 2026', dlabel_pl='11 listopada 2026', mins=ABOUT_MINS),
   dict(slug='say-hop', n='02', img='hop-jump', ih=533, topic='Letter', title='Say hop.', it='hop', ex='Relax. You’ve already done the hard part. A letter to the founders, CEOs and boards of Poland’s best companies.',
        ex_pl='Wyluzuj. Najtrudniejsze masz już za sobą. List do założycieli, prezesów i zarządów najlepszych polskich firm.', date='2026-11-11', dlabel='11 November 2026', dlabel_pl='11 listopada 2026', mins=SAY_MINS),
 ]
 pl('Say', 'Powiedzcie'); pl('Why we’re', 'Dlaczego tu'); pl('here', 'jesteśmy')
+pl('It’s the season to be', 'Sezon na'); pl(H3['title']['it'], H3['title']['it_pl'])
 for r in REAL:
     pl(r['ex'], r['ex_pl'])
     pl(f"{r['dlabel']} · {r['mins']} min read", f"{r['dlabel_pl']} · {r['mins']} min czytania")
@@ -293,6 +300,80 @@ main = f"""<main id="main" class="art art--note" data-page="articles">
 </main>"""
 pl(f' · {ABOUT_MINS} min read', f' · {ABOUT_MINS} min czytania')
 open(os.path.join(PUB, 'articles', 'why-were-here.html'), 'w', encoding='utf8').write(page('Why we’re here. The founders of HOP · HOP.', BY['why-were-here']['ex'], main, robots=False))
+# ---------- It's the season to be hoptimistic. (23 December 2026): English and Polish both in the page ----------
+def both(en, plt, tag='span', attrs=''):
+    return f'<{tag}{attrs} data-l="en" data-notr>{en}</{tag}><{tag}{attrs} data-l="pl" lang="pl" data-notr>{plt}</{tag}>'
+def tit(t, it):
+    body = t[:-1] if t.endswith('.') else t; i = body.find(it)
+    return e(body[:i]) + '<em>' + e(it) + '</em>' + e(body[i+len(it):]) + ('<span class="tdot">.</span>' if t.endswith('.') else '')
+def fig(f):
+    w, h, n = f['w'], f['h'], f['name']
+    return (f'<figure class="art-fig art-fig--tall"><picture><source type="image/avif" srcset="/assets/img/r/{n}-{w}.avif"><source type="image/webp" srcset="/assets/img/r/{n}-{w}.webp">'
+            f'<img src="/assets/img/r/{n}-{w}.jpg" alt="{html.escape(f["alt"])}" data-alt-pl="{html.escape(f["alt_pl"])}" width="{w}" height="{h}" loading="lazy" decoding="async"></picture></figure>')
+def body3(lang):
+    out, n = [], 0
+    for b in H3['blocks']:
+        k = b[0]; txt = (lambda en, plt: en if lang == 'en' else plt)
+        if k == 'p': out.append(f'<p>{txt(b[1], b[2])}</p>')
+        elif k == 'h':
+            n += 1; out.append(f'<h2 class="art-sub" id="{"s" if lang == "en" else "p"}{n}"><span class="lbl lbl--m lbl--red">{n:02d}</span><span>{tdot(txt(b[1], b[2]))}</span></h2>')
+        elif k == 'fig': out.append(fig(b[1]))
+        elif k == 'ol':
+            items = ''.join(f'<li><span class="lbl lbl--m lbl--red">{j:02d}</span><span><strong>{e(txt(i[0], i[2]))}</strong> {e(txt(i[1], i[3]))}</span></li>' for j, i in enumerate(b[1], 1))
+            out.append(f'<ol class="art-list" role="list">{items}</ol>')
+        elif k == 'sign': out.append(f'<p class="art-sign"><span class="art-sign-h">{e(txt(b[1], b[2]))}</span></p>')
+        elif k == 'tag': out.append(f'<p class="art-endnote">{e(txt(b[1], b[2]))}</p>')
+    return '\n        '.join(out)
+heads3 = [b for b in H3['blocks'] if b[0] == 'h']
+def toc3(lang):
+    return ''.join(f'<li><a href="#{"s" if lang == "en" else "p"}{n}"><span class="lbl">{n:02d}</span><span>{e((b[1] if lang == "en" else b[2]).rstrip("."))}</span></a></li>' for n, b in enumerate(heads3, 1))
+hh = H3['hero']; sz = '(min-width: 1440px) 1200px, calc(100vw - 48px)'
+hs = lambda ext: ', '.join(f'/assets/img/r/{hh["name"]}-{x}.{ext} {x}w' for x in (800, 1200, 1600, 2132))
+hero3 = (f'<div class="wrap art-hero-w"><figure class="art-hero art-hero--natural"><picture><source type="image/avif" srcset="{hs("avif")}" sizes="{sz}"><source type="image/webp" srcset="{hs("webp")}" sizes="{sz}">'
+         f'<img src="/assets/img/r/{hh["name"]}-1200.jpg" srcset="{hs("jpg")}" sizes="{sz}" alt="{html.escape(hh["alt"])}" data-alt-pl="{html.escape(hh["alt_pl"])}" width="{hh["w"]}" height="{hh["h"]}" decoding="async" fetchpriority="high"></picture></figure></div>')
+T3 = H3['title']; slug3 = H3['slug']
+main = f"""<main id="main" class="art" data-page="articles">
+  <header class="s art-cover ink">
+    <div class="wrap">
+      <p class="art-crumbs"><a class="lbl" href="/articles">← All articles</a></p>
+      <h1 class="h1 art-h">{both(tit(T3['en'], T3['it']), tit(T3['pl'], T3['it_pl']))}</h1>
+      <p class="art-dek">{both(e(H3['dek']['en']), e(H3['dek']['pl']))}</p>
+      <div class="art-meta"><p class="lbl">{both(e(H3['by']['en']), e(H3['by']['pl']))} · <time datetime="{H3['date']}">{both('23 December 2026', '23 grudnia 2026')}</time> · {both(f'{H3_MINS} min read', f'{H3_MINS_PL} min czytania')}</p></div>
+    </div>
+  </header>
+  <div class="s art-body">
+    {hero3}
+    <div class="wrap art-grid">
+      <nav class="art-toc" aria-label="In this article">
+        <p class="lbl">In this article</p>
+        <ol role="list" data-l="en" data-notr>{toc3('en')}</ol><ol role="list" data-l="pl" lang="pl" data-notr>{toc3('pl')}</ol>
+        <div class="art-prog" aria-hidden="true"><span></span></div>
+      </nav>
+      <article class="art-col">
+        <div data-l="en" data-notr>
+        {body3('en')}
+        </div><div data-l="pl" lang="pl" data-notr>
+        {body3('pl')}
+        </div>
+      </article>
+    </div>
+  </div>
+  <section class="s art-by" aria-label="Written by">
+    <div class="wrap">
+      <p class="lbl">Written by</p>
+      <ul class="art-authors" role="list">{authors_html()}</ul>
+      <div class="art-next">
+        {share(slug3, T3['en'])}
+        <a class="art-nextlink" href="/articles/why-were-here"><span class="lbl">Next article</span><span class="art-nt">Why we’re <em>here</em><span class="tdot">.</span> <span aria-hidden="true">→</span></span></a>
+      </div>
+    </div>
+  </section>
+</main>"""
+pl('23 December 2026', '23 grudnia 2026')
+pl(f' · {H3_MINS} min read', f' · {H3_MINS} min czytania')
+open(os.path.join(PUB, 'articles', slug3 + '.html'), 'w', encoding='utf8').write(page(T3['en'] + ' · House of Poland · HOP.', H3['dek']['en'], main, robots=False))
+print('article written: %s (%d sections, %d min)' % (slug3, len(heads3), H3_MINS))
+
 # ---------- Sanity articles: page shell + shared parts, filled by scripts/cms.mjs at build time ----------
 open(os.path.join(PUB, 'articles', '_cms.html'), 'w', encoding='utf8').write(page('__TITLE__', '__DESC__', '<!--CMS-MAIN-->', robots=False))
 _ab = C['about']

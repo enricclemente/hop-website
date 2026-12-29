@@ -15,6 +15,12 @@
  },
  "static": [
   {
+   "slug": "season-to-be-hoptimistic",
+   "title": "It’s the season to be hoptimistic.",
+   "it": "hoptimistic",
+   "date": "2026-12-23"
+  },
+  {
    "slug": "why-were-here",
    "title": "Why we’re here.",
    "it": "here",
